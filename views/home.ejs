@@ -11,7 +11,7 @@
     <h2>URL Generator</h2>
     <form method="post" action="/url">
         <label for="url">Enter your URL : </label>
-        <input type="text" name="url" placeholder="https://example.com">
+        <input type="text" name="url" placeholder="https://example.com" required>
         <button>Generate</button>
         <% if (locals.id) { %>
             <p>URL Generated :
